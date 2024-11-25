@@ -1,4 +1,3 @@
-Welcome to the evil-must-die wiki! <br>
 Our initial ideas for our game are:
 - Our initial ideas were that we wanted a very cute aesthetic for the characters. The idea is that the characters spread love and through that the fight the evil and progress through the game making it a happy place again.​
 
