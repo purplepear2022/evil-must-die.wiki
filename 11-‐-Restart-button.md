@@ -1,0 +1,3 @@
+Then we needed to make a restart button so the user can play the game again and it would restart when the user dies. During this stage we also had problems with the size of our character, not matter what we did the character was always very small and would float above the platforms. We realised the reason it kept floating is because the image was in the middle of the page cause of how it was made, so we needed to move it to the bottom. Another thing we changed during this phase was making it so the user can only jump once when they push the space bar. 
+
+![Picture8](https://github.com/user-attachments/assets/eb7ea0ac-a6d4-401f-8876-4ef692f4f6f0)
